@@ -1,0 +1,22 @@
+# Unreal generates these locally.
+/Binaries/
+/Build/Windows/FileOpenOrder/*.log
+/Builds/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Plugins/*/Binaries/
+/Plugins/*/Intermediate/
+/Content/Developers/
+/Content/Collections/Local/
+
+# Generated IDE and workspace files
+/.vs/
+/.idea/
+/*.sln
+/*.slnx
+/*.suo
+/*.VC.db
+/*.code-workspace
+/*.xcodeproj/
+/*.xcworkspace/
